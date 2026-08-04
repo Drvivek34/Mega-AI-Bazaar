@@ -4,7 +4,9 @@
 
 **Live site:** https://drvivek34.github.io/Mega-AI-Bazaar/
 
-This is the landing site (GitHub Pages) that ties together every bazaar:
+This is the landing site (GitHub Pages) that ties together every public bazaar:
+
+**Refresh status:** catalog metadata and static item indexes were synchronized on **2026-08-04**. The private `Bazaar-Ops` repository is intentionally excluded.
 
 | Bazaar | What's inside | Repo |
 |---|---|---|
@@ -16,6 +18,7 @@ This is the landing site (GitHub Pages) that ties together every bazaar:
 | 🛡️ Jailbreak Bazaar | LLM red-team research + defenses | [Jailbreak-Bazaar](https://github.com/Drvivek34/Jailbreak-Bazaar) |
 | ∞ Loop Bazaar | 5,000+ repeatable AI agent loops | [Loop-Bazaar](https://github.com/Drvivek34/Loop-Bazaar) |
 | ⚙️ Automation Bazaar | n8n / Make / Zapier / cron automations | [Automation-Bazaar](https://github.com/Drvivek34/Automation-Bazaar) |
+| 🤖 Prompt Bazaar | Developer prompts for Claude Code, Aider, Codex, Open Code, and more | [Prompt-Bazaar](https://github.com/Drvivek34/Prompt-Bazaar) |
 
 ## What's here
 - `index.html`, `style.css`, `app.js` — the static site (cards + client-side search).

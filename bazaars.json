@@ -9,8 +9,33 @@
       "repo": "Skill-Bazaar",
       "tagline": "AI Agent Skills (SKILL.md), organized by category.",
       "description": "An all-in-one open collection of portable Agent Skills (SKILL.md) from across GitHub and the web. Browse, filter by category, and rate top developer capabilities.",
-      "categories": ["coding-development","data-analysis","writing-content","research","productivity","devops-infrastructure","security","design-creative","business-finance","marketing-seo","education","automation","ai-ml","testing-qa","documentation","web-scraping-data","media-audio-video","science-math","legal-compliance","healthcare-medical","communication","misc"],
-      "accent": "#10BECA"
+      "categories": [
+        "coding-development",
+        "data-analysis",
+        "writing-content",
+        "research",
+        "productivity",
+        "devops-infrastructure",
+        "security",
+        "design-creative",
+        "business-finance",
+        "marketing-seo",
+        "education",
+        "automation",
+        "ai-ml",
+        "testing-qa",
+        "documentation",
+        "web-scraping-data",
+        "media-audio-video",
+        "science-math",
+        "legal-compliance",
+        "healthcare-medical",
+        "communication",
+        "misc"
+      ],
+      "accent": "#10BECA",
+      "lastUpdated": "2026-08-04",
+      "entryCount": 22
     },
     {
       "id": "mcp",
@@ -18,9 +43,32 @@
       "name": "MCP Bazaar",
       "repo": "MCP-Bazaar",
       "tagline": "Model Context Protocol servers & tools.",
-      "description": "A curated catalog of Model Context Protocol (MCP) servers and tools connecting LLMs to databases, file storage, web search APIs, and browsers. Rate and submit.",
-      "categories": ["databases","filesystems-storage","version-control","cloud-services","search-web","browser-automation","communication","productivity","dev-tools","ai-ml","knowledge-memory","monitoring-observability","finance","security","media","maps-location","social-media","ecommerce","iot-hardware","misc"],
-      "accent": "#6C5CE7"
+      "description": "A curated catalog of Model Context Protocol servers and tools, including current local stdio and remote HTTP deployments.",
+      "categories": [
+        "databases",
+        "filesystems-storage",
+        "version-control",
+        "cloud-services",
+        "search-web",
+        "browser-automation",
+        "communication",
+        "productivity",
+        "dev-tools",
+        "ai-ml",
+        "knowledge-memory",
+        "monitoring-observability",
+        "finance",
+        "security",
+        "media",
+        "maps-location",
+        "social-media",
+        "ecommerce",
+        "iot-hardware",
+        "misc"
+      ],
+      "accent": "#6C5CE7",
+      "lastUpdated": "2026-08-04",
+      "entryCount": 17
     },
     {
       "id": "custom-instruction",
@@ -29,8 +77,30 @@
       "repo": "Custom-Instruction-Bazaar",
       "tagline": "System prompts & custom instructions for LLMs.",
       "description": "Curated system prompts and custom instruction packs for ChatGPT, Claude Projects, Gemini Gems, and other LLMs. Discover and rate optimized developer persona rules.",
-      "categories": ["coding-development","writing-editing","business-strategy","marketing-sales","research-analysis","education-tutoring","creative-roleplay","productivity","customer-support","data-analytics","legal","medical-health","finance-investing","language-learning","personal-development","hr-recruiting","gaming","security","misc"],
-      "accent": "#D62828"
+      "categories": [
+        "coding-development",
+        "writing-editing",
+        "business-strategy",
+        "marketing-sales",
+        "research-analysis",
+        "education-tutoring",
+        "creative-roleplay",
+        "productivity",
+        "customer-support",
+        "data-analytics",
+        "legal",
+        "medical-health",
+        "finance-investing",
+        "language-learning",
+        "personal-development",
+        "hr-recruiting",
+        "gaming",
+        "security",
+        "misc"
+      ],
+      "accent": "#D62828",
+      "lastUpdated": "2026-08-04",
+      "entryCount": 12
     },
     {
       "id": "slash-command",
@@ -39,18 +109,56 @@
       "repo": "Slash-Command-Bazaar",
       "tagline": "Slash commands for Claude Code & other AI CLIs.",
       "description": "A curated repository of reusable slash command (/command) definitions for Claude Code, Aider, and other AI developer command-line interfaces. Discover and rate commands.",
-      "categories": ["git-version-control","code-review","testing","refactoring","documentation","debugging","devops-cicd","security","database","frontend","backend","project-management","ai-prompts","file-operations","productivity","misc"],
-      "accent": "#F39C12"
+      "categories": [
+        "git-version-control",
+        "code-review",
+        "testing",
+        "refactoring",
+        "documentation",
+        "debugging",
+        "devops-cicd",
+        "security",
+        "database",
+        "frontend",
+        "backend",
+        "project-management",
+        "ai-prompts",
+        "file-operations",
+        "productivity",
+        "misc"
+      ],
+      "accent": "#F39C12",
+      "lastUpdated": "2026-08-04",
+      "entryCount": 14
     },
     {
       "id": "free-api",
       "emoji": "🆓",
       "name": "Free API Bazaar",
       "repo": "Free-API-Bazaar",
-      "tagline": "Free LLM & AI APIs, with their real limits.",
-      "description": "A living directory of free-tier LLM inference, image, audio, video, and embedding APIs with real limits and OpenAI compatibility verified. Discover free endpoints.",
-      "categories": ["free-llm-inference","free-trials-credits","openai-compatible","image-generation","audio-tts-stt","embeddings","vision-multimodal","video-generation","code-models","gateways-routers","local-self-hosted","rate-limit-notes","misc"],
-      "accent": "#2ECC71"
+      "tagline": "Current free and trial AI API offers, with limits and verification dates.",
+      "description": "A living directory of free-tier and trial LLM, image, audio, video, search, browser, and developer APIs with current limits, model lists, OpenAI compatibility, signup links, and verification dates.",
+      "categories": [
+        "free-llm-inference",
+        "free-trials-credits",
+        "openai-compatible",
+        "image-generation",
+        "audio-tts-stt",
+        "embeddings",
+        "vision-multimodal",
+        "video-generation",
+        "code-models",
+        "gateways-routers",
+        "local-self-hosted",
+        "rate-limit-notes",
+        "search-web",
+        "browser-tools",
+        "cli-tools",
+        "misc"
+      ],
+      "accent": "#2ECC71",
+      "lastUpdated": "2026-08-04",
+      "entryCount": 93
     },
     {
       "id": "jailbreak",
@@ -59,8 +167,27 @@
       "repo": "Jailbreak-Bazaar",
       "tagline": "LLM red-team techniques + defenses (authorized testing only).",
       "description": "A defensive security-research catalog of LLM jailbreak, prompt injection, and red-team techniques paired with detailed mitigations to harden model safety.",
-      "categories": ["prompt-injection","instruction-override","roleplay-personas","encoding-obfuscation","context-manipulation","multi-turn-attacks","payload-splitting","system-prompt-extraction","refusal-suppression","data-exfiltration","tool-agent-abuse","model-specific","defenses-mitigations","benchmarks-datasets","tooling","misc"],
-      "accent": "#34495E"
+      "categories": [
+        "prompt-injection",
+        "instruction-override",
+        "roleplay-personas",
+        "encoding-obfuscation",
+        "context-manipulation",
+        "multi-turn-attacks",
+        "payload-splitting",
+        "system-prompt-extraction",
+        "refusal-suppression",
+        "data-exfiltration",
+        "tool-agent-abuse",
+        "model-specific",
+        "defenses-mitigations",
+        "benchmarks-datasets",
+        "tooling",
+        "misc"
+      ],
+      "accent": "#34495E",
+      "lastUpdated": "2026-08-04",
+      "entryCount": 10
     },
     {
       "id": "loop",
@@ -69,8 +196,16 @@
       "repo": "Loop-Bazaar",
       "tagline": "5,000+ repeatable AI agent loops, sorted by rating.",
       "description": "Discover 5,000+ repeatable AI agent loops, design patterns, and stop-condition prompts. Search, filter by category, and rate workflows for Claude Code and Aider.",
-      "categories": ["engineering","evaluation","operations","content","design"],
-      "accent": "#E84393"
+      "categories": [
+        "engineering",
+        "evaluation",
+        "operations",
+        "content",
+        "design"
+      ],
+      "accent": "#E84393",
+      "lastUpdated": "2026-08-04",
+      "entryCount": 5121
     },
     {
       "id": "automation",
@@ -79,18 +214,35 @@
       "repo": "Automation-Bazaar",
       "tagline": "n8n, Make.com, Zapier, scripts & cron automations.",
       "description": "Curated catalog of automation workflows across n8n, Make.com, Zapier, and custom cron scripts. Discover, rate, and submit ready-to-use templates for workflow automation.",
-      "categories": ["n8n","make-com","zapier","scripts","schedules-cron","other-platforms"],
-      "accent": "#00B894"
+      "categories": [
+        "n8n",
+        "make-com",
+        "zapier",
+        "scripts",
+        "schedules-cron",
+        "other-platforms"
+      ],
+      "accent": "#00B894",
+      "lastUpdated": "2026-08-04",
+      "entryCount": 41
     },
     {
       "id": "prompt",
       "emoji": "🤖",
       "name": "Prompt Bazaar",
       "repo": "Prompt-Bazaar",
-      "tagline": "5,000+ developer prompts for coding agents (Claude Code, Aider, Codex, Open Code, and more).",
+      "tagline": "5,000+ developer prompts for coding agents, reviewed and attributed.",
       "description": "Curated library of over 5,000 developer prompts, Aider rules files, Claude Code instructions, and Codex templates. Rate and submit system instructions.",
-      "categories": ["claude-code","aider","open-code","codex","misc"],
-      "accent": "#00CEC9"
+      "categories": [
+        "claude-code",
+        "aider",
+        "open-code",
+        "codex",
+        "misc"
+      ],
+      "accent": "#00CEC9",
+      "lastUpdated": "2026-08-04",
+      "entryCount": 5009
     }
   ]
 }

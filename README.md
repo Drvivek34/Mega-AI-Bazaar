@@ -6,7 +6,7 @@
 
 This is the landing site (GitHub Pages) that ties together every public bazaar:
 
-**Refresh status:** catalog metadata and static item indexes were synchronized on **2026-08-04**. The private `Bazaar-Ops` repository is intentionally excluded.
+**Refresh status:** catalog metadata and static item indexes were synchronized on **2026-08-24** (web-search refresh: Tavily / Exa / Firecrawl / Brave free-tier facts re-verified; new search MCP servers, skill, prompt, loops, automations, slash command, custom instruction, and defensive jailbreak entries added across bazaars). The private `Bazaar-Ops` repository is intentionally excluded.
 
 | Bazaar | What's inside | Repo |
 |---|---|---|

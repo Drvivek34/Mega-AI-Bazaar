@@ -34,8 +34,8 @@
         "misc"
       ],
       "accent": "#10BECA",
-      "lastUpdated": "2026-08-04",
-      "entryCount": 22
+      "lastUpdated": "2026-08-24",
+      "entryCount": 23
     },
     {
       "id": "mcp",
@@ -67,8 +67,8 @@
         "misc"
       ],
       "accent": "#6C5CE7",
-      "lastUpdated": "2026-08-04",
-      "entryCount": 17
+      "lastUpdated": "2026-08-24",
+      "entryCount": 22
     },
     {
       "id": "custom-instruction",
@@ -99,8 +99,8 @@
         "misc"
       ],
       "accent": "#D62828",
-      "lastUpdated": "2026-08-04",
-      "entryCount": 12
+      "lastUpdated": "2026-08-24",
+      "entryCount": 13
     },
     {
       "id": "slash-command",
@@ -128,8 +128,8 @@
         "misc"
       ],
       "accent": "#F39C12",
-      "lastUpdated": "2026-08-04",
-      "entryCount": 14
+      "lastUpdated": "2026-08-24",
+      "entryCount": 15
     },
     {
       "id": "free-api",
@@ -157,8 +157,8 @@
         "misc"
       ],
       "accent": "#2ECC71",
-      "lastUpdated": "2026-08-04",
-      "entryCount": 93
+      "lastUpdated": "2026-08-24",
+      "entryCount": 94
     },
     {
       "id": "jailbreak",
@@ -186,8 +186,8 @@
         "misc"
       ],
       "accent": "#34495E",
-      "lastUpdated": "2026-08-04",
-      "entryCount": 10
+      "lastUpdated": "2026-08-24",
+      "entryCount": 11
     },
     {
       "id": "loop",
@@ -204,8 +204,8 @@
         "design"
       ],
       "accent": "#E84393",
-      "lastUpdated": "2026-08-04",
-      "entryCount": 5121
+      "lastUpdated": "2026-08-24",
+      "entryCount": 5124
     },
     {
       "id": "automation",
@@ -223,8 +223,8 @@
         "other-platforms"
       ],
       "accent": "#00B894",
-      "lastUpdated": "2026-08-04",
-      "entryCount": 41
+      "lastUpdated": "2026-08-24",
+      "entryCount": 43
     },
     {
       "id": "prompt",
@@ -241,8 +241,8 @@
         "misc"
       ],
       "accent": "#00CEC9",
-      "lastUpdated": "2026-08-04",
-      "entryCount": 5009
+      "lastUpdated": "2026-08-24",
+      "entryCount": 5010
     }
   ]
 }

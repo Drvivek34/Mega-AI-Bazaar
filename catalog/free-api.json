@@ -1,1 +1,664 @@
-{"id":"free-api","count":93,"items":[{"title":"Amazon Bedrock","category":"vision-multimodal","author":"API-Pulse registry","rating":0.0,"url":"https://aws.amazon.com/bedrock/"},{"title":"Baseten","category":"image-generation","author":"API-Pulse registry","rating":0.0,"url":"https://www.baseten.co/"},{"title":"Cerebras","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://inference-docs.cerebras.ai/support/rate-limits"},{"title":"Cloudflare","category":"image-generation","author":"API-Pulse registry","rating":0.0,"url":"https://dash.cloudflare.com/"},{"title":"Fireworks","category":"image-generation","author":"API-Pulse registry","rating":0.0,"url":"https://fireworks.ai/"},{"title":"Google Vertex","category":"free-trials-credits","author":"API-Pulse registry","rating":0.0,"url":"https://cloud.google.com/vertex-ai"},{"title":"MiniMax","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://platform.minimaxi.com/"},{"title":"Mistral","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://console.mistral.ai/api-keys"},{"title":"Morph","category":"image-generation","author":"API-Pulse registry","rating":0.0,"url":"https://www.morph.so/"},{"title":"NovitaAI","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://novita.ai/"},{"title":"Parasail","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://parasail.io/"},{"title":"Perplexity","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://www.perplexity.ai/pro"},{"title":"SambaNova","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://cloud.sambanova.ai/"},{"title":"SiliconFlow","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://siliconflow.cn/zh-cn/"},{"title":"Weights & Biases","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://wandb.ai/"},{"title":"Xiaomi","category":"audio-tts-stt","author":"API-Pulse registry","rating":0.0,"url":"https://xiaoai.mi.com/"},{"title":"AI21","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://www.ai21.com/"},{"title":"AionLabs","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://www.aionlabs.ai/"},{"title":"AkashML","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://akash.network/"},{"title":"Alibaba Cloud Int.","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://www.alibabacloud.com/"},{"title":"Anthropic","category":"free-trials-credits","author":"API-Pulse registry","rating":0.0,"url":"https://console.anthropic.com/"},{"title":"Arcee AI","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://www.arcee.ai/"},{"title":"AtlasCloud","category":"image-generation","author":"API-Pulse registry","rating":0.0,"url":"https://atlascloud.io/"},{"title":"Azure","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://azure.microsoft.com/"},{"title":"Baidu Qianfan","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://cloud.baidu.com/doc/qianfan-api/s/3m7of64lb"},{"title":"Chutes","category":"image-generation","author":"API-Pulse registry","rating":0.0,"url":"https://chutes.ai/"},{"title":"Clarifai","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://www.clarifai.com/"},{"title":"Cohere","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://dashboard.cohere.com/api-keys"},{"title":"Decart","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://www.decart.ai/"},{"title":"DeepInfra","category":"image-generation","author":"API-Pulse registry","rating":0.0,"url":"https://deepinfra.com/"},{"title":"DeepSeek","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://platform.deepseek.com/"},{"title":"DigitalOcean","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://www.digitalocean.com/"},{"title":"Friendli","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://friendli.ai/"},{"title":"GMI Cloud","category":"image-generation","author":"API-Pulse registry","rating":0.0,"url":"https://gmicloud.com/"},{"title":"Google AI Studio","category":"free-llm-inference","author":"API-Pulse registry","rating":0.0,"url":"https://ai.google.dev/gemini-api/docs/pricing"},{"title":"Groq","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://console.groq.com/keys"},{"title":"Inception","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://www.g42.ai/"},{"title":"Inceptron","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://inceptron.com/"},{"title":"Infermatic","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://infermatic.ai/"},{"title":"Inflection","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://inflection.ai/"},{"title":"io.net","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://io.net/"},{"title":"Liquid","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://www.liquid.ai/"},{"title":"Mancer","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://mancer.tech/"},{"title":"Moonshot AI","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://platform.moonshot.cn/"},{"title":"Nebius Token Factory","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://nebius.ai/"},{"title":"NextBit","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://nextbit.ai/"},{"title":"OpenAI","category":"vision-multimodal","author":"API-Pulse registry","rating":0.0,"url":"https://platform.openai.com/"},{"title":"OpenInference","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://openinference.io/"},{"title":"Perceptron","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://perceptron.ai/"},{"title":"Phala","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://phala.network/"},{"title":"Poolside","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://poolside.ai/"},{"title":"Reka AI","category":"vision-multimodal","author":"API-Pulse registry","rating":0.0,"url":"https://www.reka.ai/"},{"title":"Relace","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://relace.co/"},{"title":"StepFun","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://platform.stepfun.com/"},{"title":"Switchpoint","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://switchpoint.ai/"},{"title":"Together","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://together.ai/"},{"title":"Venice","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://venice.ai/"},{"title":"Wafer","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://wafer.ai/"},{"title":"xAI","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://console.x.ai/"},{"title":"Z.ai","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://open.bigmodel.cn/"},{"title":"Akamai Cloud","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://www.linode.com/"},{"title":"Azure Cloud","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://azure.microsoft.com/"},{"title":"Brave Search API","category":"search-web","author":"API-Pulse registry","rating":0.0,"url":"https://brave.com/search/api/"},{"title":"Google Custom Search JSON API","category":"search-web","author":"API-Pulse registry","rating":0.0,"url":"https://developers.google.com/custom-search/v1/overview"},{"title":"Deepgram API","category":"audio-tts-stt","author":"API-Pulse registry","rating":0.0,"url":"https://deepgram.com/"},{"title":"AssemblyAI API","category":"audio-tts-stt","author":"API-Pulse registry","rating":0.0,"url":"https://www.assemblyai.com/pricing"},{"title":"Qoder","category":"cli-tools","author":"API-Pulse registry","rating":0.0,"url":"https://qoder.io/"},{"title":"Ollama","category":"cli-tools","author":"API-Pulse registry","rating":0.0,"url":"https://ollama.com/"},{"title":"WaCLI","category":"cli-tools","author":"API-Pulse registry","rating":0.0,"url":"https://github.com/topics/whatsapp-cli"},{"title":"BlogWatcher CLI","category":"cli-tools","author":"API-Pulse registry","rating":0.0,"url":"https://github.com/"},{"title":"Hermes Agent CLI","category":"cli-tools","author":"API-Pulse registry","rating":0.0,"url":"https://github.com/"},{"title":"Novita AI Sandbox Browser","category":"browser-tools","author":"API-Pulse registry","rating":0.0,"url":"https://novita.ai/sandbox"},{"title":"ChangeDetection.io","category":"browser-tools","author":"API-Pulse registry","rating":0.0,"url":"https://changedetection.io/"},{"title":"OpenRouter","category":"gateways-routers","author":"API-Pulse registry","rating":0.0,"url":"https://openrouter.ai/docs/api/reference/limits"},{"title":"NVIDIA NIM","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://build.nvidia.com"},{"title":"Ollama Cloud","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://ollama.com/"},{"title":"Kilocode","category":"openai-compatible","author":"API-Pulse registry","rating":0.0,"url":"https://kilo.ai/"},{"title":"Firecrawl","category":"search-web","author":"API-Pulse registry","rating":0.0,"url":"https://www.firecrawl.dev/"},{"title":"Exa","category":"search-web","author":"API-Pulse registry","rating":0.0,"url":"https://exa.ai/"},{"title":"Parallel","category":"search-web","author":"API-Pulse registry","rating":0.0,"url":"https://parallel.ai/"},{"title":"Tavily","category":"search-web","author":"API-Pulse registry","rating":0.0,"url":"https://tavily.com/"},{"title":"Browserbase","category":"browser-tools","author":"API-Pulse registry","rating":0.0,"url":"https://www.browserbase.com/"},{"title":"Fal.ai","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://fal.ai/"},{"title":"Krea","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://www.krea.ai/"},{"title":"ElevenLabs","category":"audio-tts-stt","author":"API-Pulse registry","rating":0.0,"url":"https://elevenlabs.io/"},{"title":"Voice Tools (OpenAI)","category":"audio-tts-stt","author":"API-Pulse registry","rating":0.0,"url":"https://platform.openai.com/"},{"title":"Mistral API (Voxtral)","category":"audio-tts-stt","author":"API-Pulse registry","rating":0.0,"url":"https://console.mistral.ai/"},{"title":"Honcho","category":"cli-tools","author":"API-Pulse registry","rating":0.0,"url":"https://honcho.dev/"},{"title":"Langfuse","category":"misc","author":"API-Pulse registry","rating":0.0,"url":"https://langfuse.com/"},{"title":"Camofox","category":"browser-tools","author":"API-Pulse registry","rating":0.0,"url":"https://github.com/daijro/camoufox"},{"title":"Browser-use","category":"browser-tools","author":"API-Pulse registry","rating":0.0,"url":"https://browser-use.com/"},{"title":"SearXNG","category":"search-web","author":"API-Pulse registry","rating":0.0,"url":"https://github.com/searxng/searxng"},{"title":"GitHub API","category":"cli-tools","author":"API-Pulse registry","rating":0.0,"url":"https://github.com/settings/tokens"}]}
+{
+  "id": "free-api",
+  "count": 94,
+  "items": [
+    {
+      "title": "Amazon Bedrock",
+      "category": "vision-multimodal",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://aws.amazon.com/bedrock/"
+    },
+    {
+      "title": "Baseten",
+      "category": "image-generation",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.baseten.co/"
+    },
+    {
+      "title": "Cerebras",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://inference-docs.cerebras.ai/support/rate-limits"
+    },
+    {
+      "title": "Cloudflare",
+      "category": "image-generation",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://dash.cloudflare.com/"
+    },
+    {
+      "title": "Fireworks",
+      "category": "image-generation",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://fireworks.ai/"
+    },
+    {
+      "title": "Google Vertex",
+      "category": "free-trials-credits",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://cloud.google.com/vertex-ai"
+    },
+    {
+      "title": "MiniMax",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://platform.minimaxi.com/"
+    },
+    {
+      "title": "Mistral",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://console.mistral.ai/api-keys"
+    },
+    {
+      "title": "Morph",
+      "category": "image-generation",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.morph.so/"
+    },
+    {
+      "title": "NovitaAI",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://novita.ai/"
+    },
+    {
+      "title": "Parasail",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://parasail.io/"
+    },
+    {
+      "title": "Perplexity",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.perplexity.ai/pro"
+    },
+    {
+      "title": "SambaNova",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://cloud.sambanova.ai/"
+    },
+    {
+      "title": "SiliconFlow",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://siliconflow.cn/zh-cn/"
+    },
+    {
+      "title": "Weights & Biases",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://wandb.ai/"
+    },
+    {
+      "title": "Xiaomi",
+      "category": "audio-tts-stt",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://xiaoai.mi.com/"
+    },
+    {
+      "title": "AI21",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.ai21.com/"
+    },
+    {
+      "title": "AionLabs",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.aionlabs.ai/"
+    },
+    {
+      "title": "AkashML",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://akash.network/"
+    },
+    {
+      "title": "Alibaba Cloud Int.",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.alibabacloud.com/"
+    },
+    {
+      "title": "Anthropic",
+      "category": "free-trials-credits",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://console.anthropic.com/"
+    },
+    {
+      "title": "Arcee AI",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.arcee.ai/"
+    },
+    {
+      "title": "AtlasCloud",
+      "category": "image-generation",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://atlascloud.io/"
+    },
+    {
+      "title": "Azure",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://azure.microsoft.com/"
+    },
+    {
+      "title": "Baidu Qianfan",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/3m7of64lb"
+    },
+    {
+      "title": "Chutes",
+      "category": "image-generation",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://chutes.ai/"
+    },
+    {
+      "title": "Clarifai",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.clarifai.com/"
+    },
+    {
+      "title": "Cohere",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://dashboard.cohere.com/api-keys"
+    },
+    {
+      "title": "Decart",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.decart.ai/"
+    },
+    {
+      "title": "DeepInfra",
+      "category": "image-generation",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://deepinfra.com/"
+    },
+    {
+      "title": "DeepSeek",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://platform.deepseek.com/"
+    },
+    {
+      "title": "DigitalOcean",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.digitalocean.com/"
+    },
+    {
+      "title": "Friendli",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://friendli.ai/"
+    },
+    {
+      "title": "GMI Cloud",
+      "category": "image-generation",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://gmicloud.com/"
+    },
+    {
+      "title": "Google AI Studio",
+      "category": "free-llm-inference",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "title": "Groq",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://console.groq.com/keys"
+    },
+    {
+      "title": "Inception",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.g42.ai/"
+    },
+    {
+      "title": "Inceptron",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://inceptron.com/"
+    },
+    {
+      "title": "Infermatic",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://infermatic.ai/"
+    },
+    {
+      "title": "Inflection",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://inflection.ai/"
+    },
+    {
+      "title": "io.net",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://io.net/"
+    },
+    {
+      "title": "Liquid",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.liquid.ai/"
+    },
+    {
+      "title": "Mancer",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://mancer.tech/"
+    },
+    {
+      "title": "Moonshot AI",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://platform.moonshot.cn/"
+    },
+    {
+      "title": "Nebius Token Factory",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://nebius.ai/"
+    },
+    {
+      "title": "NextBit",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://nextbit.ai/"
+    },
+    {
+      "title": "OpenAI",
+      "category": "vision-multimodal",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://platform.openai.com/"
+    },
+    {
+      "title": "OpenInference",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://openinference.io/"
+    },
+    {
+      "title": "Perceptron",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://perceptron.ai/"
+    },
+    {
+      "title": "Phala",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://phala.network/"
+    },
+    {
+      "title": "Poolside",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://poolside.ai/"
+    },
+    {
+      "title": "Reka AI",
+      "category": "vision-multimodal",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.reka.ai/"
+    },
+    {
+      "title": "Relace",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://relace.co/"
+    },
+    {
+      "title": "StepFun",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://platform.stepfun.com/"
+    },
+    {
+      "title": "Switchpoint",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://switchpoint.ai/"
+    },
+    {
+      "title": "Together",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://together.ai/"
+    },
+    {
+      "title": "Venice",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://venice.ai/"
+    },
+    {
+      "title": "Wafer",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://wafer.ai/"
+    },
+    {
+      "title": "xAI",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://console.x.ai/"
+    },
+    {
+      "title": "Z.ai",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://open.bigmodel.cn/"
+    },
+    {
+      "title": "Akamai Cloud",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.linode.com/"
+    },
+    {
+      "title": "Azure Cloud",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://azure.microsoft.com/"
+    },
+    {
+      "title": "Brave Search API",
+      "category": "search-web",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://brave.com/search/api/"
+    },
+    {
+      "title": "Google Custom Search JSON API",
+      "category": "search-web",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://developers.google.com/custom-search/v1/overview"
+    },
+    {
+      "title": "Deepgram API",
+      "category": "audio-tts-stt",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://deepgram.com/"
+    },
+    {
+      "title": "AssemblyAI API",
+      "category": "audio-tts-stt",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.assemblyai.com/pricing"
+    },
+    {
+      "title": "Qoder",
+      "category": "cli-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://qoder.io/"
+    },
+    {
+      "title": "Ollama",
+      "category": "cli-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://ollama.com/"
+    },
+    {
+      "title": "WaCLI",
+      "category": "cli-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://github.com/topics/whatsapp-cli"
+    },
+    {
+      "title": "BlogWatcher CLI",
+      "category": "cli-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://github.com/"
+    },
+    {
+      "title": "Hermes Agent CLI",
+      "category": "cli-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://github.com/"
+    },
+    {
+      "title": "Novita AI Sandbox Browser",
+      "category": "browser-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://novita.ai/sandbox"
+    },
+    {
+      "title": "ChangeDetection.io",
+      "category": "browser-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://changedetection.io/"
+    },
+    {
+      "title": "OpenRouter",
+      "category": "gateways-routers",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://openrouter.ai/docs/api/reference/limits"
+    },
+    {
+      "title": "NVIDIA NIM",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://build.nvidia.com"
+    },
+    {
+      "title": "Ollama Cloud",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://ollama.com/"
+    },
+    {
+      "title": "Kilocode",
+      "category": "openai-compatible",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://kilo.ai/"
+    },
+    {
+      "title": "Firecrawl",
+      "category": "search-web",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.firecrawl.dev/"
+    },
+    {
+      "title": "Exa",
+      "category": "search-web",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://exa.ai/"
+    },
+    {
+      "title": "Parallel",
+      "category": "search-web",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://parallel.ai/"
+    },
+    {
+      "title": "Tavily",
+      "category": "search-web",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://tavily.com/"
+    },
+    {
+      "title": "Browserbase",
+      "category": "browser-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.browserbase.com/"
+    },
+    {
+      "title": "Fal.ai",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://fal.ai/"
+    },
+    {
+      "title": "Krea",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://www.krea.ai/"
+    },
+    {
+      "title": "ElevenLabs",
+      "category": "audio-tts-stt",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://elevenlabs.io/"
+    },
+    {
+      "title": "Voice Tools (OpenAI)",
+      "category": "audio-tts-stt",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://platform.openai.com/"
+    },
+    {
+      "title": "Mistral API (Voxtral)",
+      "category": "audio-tts-stt",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://console.mistral.ai/"
+    },
+    {
+      "title": "Honcho",
+      "category": "cli-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://honcho.dev/"
+    },
+    {
+      "title": "Langfuse",
+      "category": "misc",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://langfuse.com/"
+    },
+    {
+      "title": "Camofox",
+      "category": "browser-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://github.com/daijro/camoufox"
+    },
+    {
+      "title": "Browser-use",
+      "category": "browser-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://browser-use.com/"
+    },
+    {
+      "title": "SearXNG",
+      "category": "search-web",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://github.com/searxng/searxng"
+    },
+    {
+      "title": "GitHub API",
+      "category": "cli-tools",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://github.com/settings/tokens"
+    },
+    {
+      "title": "Serper.dev",
+      "category": "search-web",
+      "author": "API-Pulse registry",
+      "rating": 0.0,
+      "url": "https://serper.dev/"
+    }
+  ]
+}

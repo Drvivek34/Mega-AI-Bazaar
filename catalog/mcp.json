@@ -1,1 +1,160 @@
-{"id":"mcp","count":17,"items":[{"title":"Fetch HTTP URL MCP Server","category":"browser-automation","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/browser-automation/fetch-url-mcp"},{"title":"Playwright MCP","category":"browser-automation","author":"Microsoft","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/browser-automation/playwright-mcp"},{"title":"Puppeteer Web Browser MCP","category":"browser-automation","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/browser-automation/puppeteer-mcp"},{"title":"Azure MCP Server","category":"cloud-services","author":"Microsoft","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/cloud-services/azure-mcp-server"},{"title":"Slack MCP Server","category":"communication","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/communication/slack-mcp"},{"title":"PostgreSQL MCP Server","category":"databases","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/databases/postgres-mcp"},{"title":"Redis MCP Server","category":"databases","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/databases/redis-mcp"},{"title":"SQLite MCP Server","category":"databases","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/databases/sqlite-mcp"},{"title":"Azure DevOps MCP Server","category":"dev-tools","author":"Microsoft","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/dev-tools/azure-devops-mcp"},{"title":"Chrome DevTools MCP","category":"dev-tools","author":"Google Chrome DevTools Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/dev-tools/chrome-devtools-mcp"},{"title":"Local Filesystem MCP Server","category":"filesystems-storage","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/filesystems-storage/filesystem-mcp"},{"title":"Memory & Knowledge Base MCP","category":"knowledge-memory","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/knowledge-memory/memory-mcp"},{"title":"n8n MCP Server","category":"productivity","author":"czlonkowski","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/productivity/n8n-mcp"},{"title":"Brave Search MCP Server","category":"search-web","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/search-web/brave-search-mcp"},{"title":"Xiaohongshu MCP","category":"social-media","author":"xpzouying","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/social-media/xiaohongshu-mcp"},{"title":"Git CLI MCP Server","category":"version-control","author":"Model Context Protocol Team","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/version-control/git-cli-mcp"},{"title":"GitHub MCP Server","category":"version-control","author":"GitHub","rating":0.0,"url":"https://github.com/Drvivek34/MCP-Bazaar/tree/main/version-control/github-mcp-server"}]}
+{
+  "id": "mcp",
+  "count": 22,
+  "items": [
+    {
+      "title": "Fetch HTTP URL MCP Server",
+      "category": "browser-automation",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/browser-automation/fetch-url-mcp"
+    },
+    {
+      "title": "Playwright MCP",
+      "category": "browser-automation",
+      "author": "Microsoft",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/browser-automation/playwright-mcp"
+    },
+    {
+      "title": "Puppeteer Web Browser MCP",
+      "category": "browser-automation",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/browser-automation/puppeteer-mcp"
+    },
+    {
+      "title": "Azure MCP Server",
+      "category": "cloud-services",
+      "author": "Microsoft",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/cloud-services/azure-mcp-server"
+    },
+    {
+      "title": "Slack MCP Server",
+      "category": "communication",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/communication/slack-mcp"
+    },
+    {
+      "title": "PostgreSQL MCP Server",
+      "category": "databases",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/databases/postgres-mcp"
+    },
+    {
+      "title": "Redis MCP Server",
+      "category": "databases",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/databases/redis-mcp"
+    },
+    {
+      "title": "SQLite MCP Server",
+      "category": "databases",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/databases/sqlite-mcp"
+    },
+    {
+      "title": "Azure DevOps MCP Server",
+      "category": "dev-tools",
+      "author": "Microsoft",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/dev-tools/azure-devops-mcp"
+    },
+    {
+      "title": "Chrome DevTools MCP",
+      "category": "dev-tools",
+      "author": "Google Chrome DevTools Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/dev-tools/chrome-devtools-mcp"
+    },
+    {
+      "title": "Local Filesystem MCP Server",
+      "category": "filesystems-storage",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/filesystems-storage/filesystem-mcp"
+    },
+    {
+      "title": "Memory & Knowledge Base MCP",
+      "category": "knowledge-memory",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/knowledge-memory/memory-mcp"
+    },
+    {
+      "title": "n8n MCP Server",
+      "category": "productivity",
+      "author": "czlonkowski",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/productivity/n8n-mcp"
+    },
+    {
+      "title": "Brave Search MCP Server",
+      "category": "search-web",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/search-web/brave-search-mcp"
+    },
+    {
+      "title": "Xiaohongshu MCP",
+      "category": "social-media",
+      "author": "xpzouying",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/social-media/xiaohongshu-mcp"
+    },
+    {
+      "title": "Git CLI MCP Server",
+      "category": "version-control",
+      "author": "Model Context Protocol Team",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/version-control/git-cli-mcp"
+    },
+    {
+      "title": "GitHub MCP Server",
+      "category": "version-control",
+      "author": "GitHub",
+      "rating": 0.0,
+      "url": "https://github.com/Drvivek34/MCP-Bazaar/tree/main/version-control/github-mcp-server"
+    },
+    {
+      "title": "Tavily Search MCP Server",
+      "category": "search-web",
+      "author": "MCP Bazaar Community",
+      "rating": 0.0,
+      "url": "https://github.com/tavily-ai/tavily-mcp"
+    },
+    {
+      "title": "Exa MCP Server",
+      "category": "search-web",
+      "author": "MCP Bazaar Community",
+      "rating": 0.0,
+      "url": "https://github.com/exa-labs/exa-mcp-server"
+    },
+    {
+      "title": "Firecrawl MCP Server",
+      "category": "search-web",
+      "author": "MCP Bazaar Community",
+      "rating": 0.0,
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server"
+    },
+    {
+      "title": "SearXNG MCP Server",
+      "category": "search-web",
+      "author": "MCP Bazaar Community",
+      "rating": 0.0,
+      "url": "https://github.com/nickclyde/searxng-mcp-server"
+    },
+    {
+      "title": "DuckDuckGo MCP Server",
+      "category": "search-web",
+      "author": "MCP Bazaar Community",
+      "rating": 0.0,
+      "url": "https://github.com/nickclyde/duckduckgo-mcp-server"
+    }
+  ]
+}
